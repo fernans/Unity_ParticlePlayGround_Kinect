@@ -1,0 +1,35 @@
+# Unity generated caches and local artifacts (project lives in test1/)
+test1/Library/
+test1/Temp/
+test1/Obj/
+test1/Logs/
+test1/UserSettings/
+test1/.vs/
+
+# Generated IDE / build solution and project files
+*.csproj
+*.unityproj
+*.sln
+*.userprefs
+*.suo
+*.user
+*.pidb
+*.booproj
+*.svd
+*.opendb
+*.VC.db
+
+# OS / editor noise
+Thumbs.db
+.DS_Store
+*.log
+
+# Large installer (>100 MB) moved to Unity_ParticlePlayGround_Kinect-assets.zip (see README)
+refs/kinect/KinectSDK-v1.8-Setup.exe
+
+# Local Asset Store shortcut containing a private user path (excluded from publication)
+refs/kinect/Asset Store - Acceso directo.lnk
+
+# Reference copies / backups (never publish)
+Copia de */
+Backup_old/
